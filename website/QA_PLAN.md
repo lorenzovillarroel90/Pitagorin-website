@@ -1,7 +1,7 @@
 # Pitagorin website QA plan
 
-This plan is written for independent Luna QA agents. QA agents are read-only:
-they must not edit files, accept visual defects as “subjective,” or rely only on
+Run these checks independently with read-only access.
+Do not edit files, accept visual defects as “subjective,” or rely only on
 source inspection when browser evidence is requested.
 
 ## Release candidate
@@ -16,7 +16,7 @@ source inspection when browser evidence is requested.
 
 ## Agent assignments
 
-### Luna browser QA: responsive visual acceptance
+### Responsive visual acceptance
 
 Test every public HTML page at these exact viewports:
 
@@ -56,7 +56,7 @@ FAQ, and privacy at 390 × 844 and 1440 × 900. Name them
 viewport, location, reproduction steps, expected result, actual result, and a
 severity of blocker, high, medium, or low.
 
-### Luna validator: semantic, accessibility, and discoverability acceptance
+### Semantic, accessibility, and discoverability acceptance
 
 Run the following checks over every HTML page:
 
@@ -85,7 +85,7 @@ Also request each local route and asset over HTTP. All public pages and assets
 must return 200; one unknown path must return the custom 404 page when tested
 in the GitHub Pages environment.
 
-### Luna browser QA: interaction and content journey
+### Interaction and content journey
 
 Complete these user journeys on both 390 × 844 and 1440 × 900:
 

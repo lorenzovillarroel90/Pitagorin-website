@@ -39,4 +39,4 @@ product guide; canonical HTML remains authoritative.
 ## Quality assurance
 
 See [`QA_PLAN.md`](QA_PLAN.md) for the desktop, mobile, accessibility,
-discoverability, and independent Luna-agent release checks.
+discoverability, and independent release checks.
