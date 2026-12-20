@@ -202,13 +202,14 @@ def footer(c: dict[str, str]) -> str:
     return f'''<footer class="site-footer"><div class="footer-inner"><div><a class="brand" href="index.html"><span class="brand-mark"><img src="../assets/app-icon.png" width="44" height="44" alt=""></span><span>Pitagorin</span></a><p class="footer-copy">{esc(c["footer"])}</p></div><nav class="footer-links" aria-label="{esc(c["footer_nav"])}">{nav}<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">{esc(c["terms"])}</a></nav></div><p class="footer-bottom">© <span data-year></span> {esc(c["available"])}</p></footer>'''
 
 
-def document(locale: str, page: str, title: str, description: str, body: str, *, og_image: str = "01_learning", schema_type: str = "WebPage", schema_extra: dict | None = None) -> str:
+def document(locale: str, page: str, title: str, description: str, body: str, *, og_image: str = "06_home", schema_type: str = "WebPage", schema_extra: dict | None = None) -> str:
     c = COPY[locale]["common"]
     url = localized_url(locale, page)
     schema = {"@context": "https://schema.org", "@type": schema_type, "name": title.split("|")[0].strip(), "description": description, "url": url, "inLanguage": locale, "isPartOf": {"@id": f"{BASE_URL}/#website"}, "about": {"@id": f"{BASE_URL}/#app"}}
     if schema_extra:
         schema.update(schema_extra)
     image_url = f"{BASE_URL}/{screenshot(locale, og_image)}" if og_image != "app-icon" else f"{BASE_URL}/assets/app-icon.png"
+    image_alt = f"{screenshot_copy(locale, og_image)[0]}: {screenshot_copy(locale, og_image)[1]}" if og_image != "app-icon" else title.split("|")[0].strip()
     return f'''<!doctype html>
 <html lang="{locale}">
 <head>
@@ -226,7 +227,7 @@ def document(locale: str, page: str, title: str, description: str, body: str, *,
   <meta property="og:url" content="{url}">
   <meta property="og:locale" content="{locale}_{locale.upper()}">
   <meta property="og:image" content="{image_url}">
-  <meta property="og:image:alt" content="{esc(title.split('|')[0].strip())}">
+  <meta property="og:image:alt" content="{esc(image_alt)}">
   <meta name="twitter:card" content="{'summary' if page == 'privacy' else 'summary_large_image'}">
   <meta name="theme-color" content="#101a3a">
   <link rel="icon" href="../assets/app-icon.png" type="image/png">
@@ -243,49 +244,49 @@ def document(locale: str, page: str, title: str, description: str, body: str, *,
 '''
 
 
-SCREENSHOT_VERSION = "v1.12"
-SCREENSHOT_KEYS = ('01_learning', '02_carry', '03_borrow', '04_multiply', '05_speed', '06_survival', '07_versus', '08_tables')
-HOME_SCREENSHOT_KEYS = ('01_learning', '02_carry', '05_speed', '08_tables')
+SCREENSHOT_VERSION = "v2.0"
+SCREENSHOT_KEYS = ('01_carry', '02_explore', '03_borrow', '04_learning', '05_tables', '06_home', '07_speed', '08_versus')
+HOME_SCREENSHOT_KEYS = ('04_learning', '01_carry', '07_speed', '02_explore')
 SCREENSHOT_COPY = {
     "es": (
-        ('Modo Aprendizaje', 'Practica sin cronómetro y consulta una ayuda si la necesitas'),
         ('Sumas con llevadas', 'Descubre adónde va el 1 que te llevas'),
+        ('Multiplicación visual', 'Descubre por qué siete grupos de ocho suman 56'),
         ('Restas con ceros', 'Sigue paso a paso cómo reagrupar las cifras'),
-        ('Multiplicación en columna', 'Resuelve los productos parciales paso a paso'),
-        ('Desafío de Velocidad', 'Resuelve tantas operaciones como puedas antes de que acabe el tiempo'),
-        ('Modo Supervivencia', 'Sigue resolviendo operaciones para continuar'),
-        ('Desafío de velocidad por parejas', 'Compite en un duelo de cálculo contra el reloj'),
+        ('Modo Aprendizaje', 'Practica sin cronómetro y consulta una ayuda si la necesitas'),
         ('Tablas de Multiplicar', 'Practica las tablas del 1 al 12'),
+        ('Inicio', 'Empieza por Aprendizaje, Velocidad o Tablas'),
+        ('Desafío de Velocidad', 'Resuelve tantas operaciones como puedas antes de que acabe el tiempo'),
+        ('Desafío de velocidad por parejas', 'Compite en un duelo de cálculo contra el reloj'),
     ),
     "de": (
-        ('Lernmodus', 'Ohne Zeitdruck üben und bei Bedarf Hilfe aufrufen'),
         ('Addition mit Übertrag', 'Sieh, wohin die übertragene 1 kommt'),
+        ('Multiplikation anschaulich', 'Sieh, warum sieben Gruppen mit je acht Elementen 56 ergeben'),
         ('Subtraktion mit Nullen', 'Verfolge das Entbündeln Schritt für Schritt'),
-        ('Schriftliche Multiplikation', 'Berechne die Teilprodukte Schritt für Schritt'),
-        ('Blitz-Challenge', 'Löse vor Ablauf der Zeit möglichst viele Aufgaben'),
-        ('Überlebensmodus', 'Rechne weiter, um im Spiel zu bleiben'),
-        ('Geschwindigkeitsduell', 'Tritt im Rechenduell gegen die Uhr an'),
+        ('Lernmodus', 'Ohne Zeitdruck üben und bei Bedarf Hilfe aufrufen'),
         ('Einmaleins', 'Übe die Reihen von 1 bis 12'),
+        ('Startseite', 'Starte mit Lernen, Tempo oder Einmaleins'),
+        ('Blitz-Challenge', 'Löse vor Ablauf der Zeit möglichst viele Aufgaben'),
+        ('Geschwindigkeitsduell', 'Tritt im Rechenduell gegen die Uhr an'),
     ),
     "fr": (
-        ('Mode Apprentissage', 'Entraîne-toi sans chrono et demande de l’aide si nécessaire'),
         ('Addition avec retenue', 'Découvre où placer le 1 de la retenue'),
+        ('Multiplication visuelle', 'Vois pourquoi sept groupes de huit donnent 56'),
         ('Soustraction avec des zéros', 'Suis chaque étape du regroupement'),
-        ('Multiplication posée', 'Calcule les produits partiels étape par étape'),
-        ('Défi Vitesse', 'Résous un maximum de calculs avant la fin du temps'),
-        ('Mode Survie', 'Continue à résoudre des calculs pour rester en jeu'),
-        ('Défi de vitesse en duel', 'Affronte un autre joueur dans un défi chronométré'),
+        ('Mode Apprentissage', 'Entraîne-toi sans chrono et demande de l’aide si nécessaire'),
         ('Tables de multiplication', 'Entraîne-toi sur les tables de 1 à 12'),
+        ('Accueil', 'Commence par l’apprentissage, la vitesse ou les tables'),
+        ('Défi Vitesse', 'Résous un maximum de calculs avant la fin du temps'),
+        ('Défi de vitesse en duel', 'Affronte un autre joueur dans un défi chronométré'),
     ),
     "it": (
-        ('Modalità Studio', 'Esercitati senza timer e chiedi aiuto quando serve'),
         ('Addizione con riporto', 'Scopri dove va l’1 del riporto'),
+        ('Moltiplicazione visiva', 'Scopri perché sette gruppi da otto fanno 56'),
         ('Sottrazione con gli zeri', 'Segui ogni passaggio del raggruppamento'),
-        ('Moltiplicazione in colonna', 'Calcola i prodotti parziali passo dopo passo'),
-        ('Sfida Velocità', 'Risolvi più operazioni che puoi prima che scada il tempo'),
-        ('Modalità Sopravvivenza', 'Continua a risolvere operazioni per restare in gioco'),
-        ('Sfida di velocità a duello', 'Sfida un altro giocatore in un duello a tempo'),
+        ('Modalità Studio', 'Esercitati senza timer e chiedi aiuto quando serve'),
         ('Tabelline', 'Esercitati con le tabelline da 1 a 12'),
+        ('Home', 'Inizia con Studio, Velocità o Tabelline'),
+        ('Sfida Velocità', 'Risolvi più operazioni che puoi prima che scada il tempo'),
+        ('Sfida di velocità a duello', 'Sfida un altro giocatore in un duello a tempo'),
     ),
 }
 
@@ -318,7 +319,7 @@ def render_index(locale: str, d: dict, c: dict) -> str:
     benefits = "".join(f'<article class="card"><div class="number-badge" aria-hidden="true">0{i}</div><h3>{esc(a)}</h3><p>{esc(b)}</p></article>' for i, (a, b) in enumerate(d["benefits"], 1))
     screens = "".join(gallery_card(locale, key) for key in HOME_SCREENSHOT_KEYS)
     audiences = "".join(f'<article class="card audience-card"><span class="tag">{esc(tag)}</span><h3>{esc(title)}</h3><p>{esc(text)}</p><div class="actions"><a class="button {"button-primary" if i == 0 else "button-dark"}" href="{"parents.html" if i == 0 else "features.html"}">{esc(action)}</a></div></article>' for i, (tag, title, text, action) in enumerate(d["audiences"]))
-    return f'''<div class="hero-shell"><section class="hero"><div class="hero-copy"><p class="eyebrow">{esc(d["hero_kicker"])}</p><h1>{esc(d["hero_title"])}</h1><p class="lede">{esc(d["hero_text"])}</p><div class="actions"><a class="button button-primary" href="https://apps.apple.com/{LANGUAGES[locale]["store"]}/app/pitagorin/id{APP_ID}">{esc(d["download"])}</a><a class="button button-ghost" href="features.html">{esc(d["explore"])}</a></div><p class="hero-note">{esc(d["device"])}</p></div><div class="hero-visual" aria-label="Pitagorin"><div class="hero-orbit" aria-hidden="true"></div><div class="phone hero-phone-side"><img src="../{screenshot(locale, "02_carry")}" width="736" height="1600" alt="{esc(screenshot_copy(locale, "02_carry")[0])}"></div><div class="phone hero-phone-main"><img src="../{screenshot(locale, "01_learning")}" width="736" height="1600" alt="{esc(screenshot_copy(locale, "01_learning")[0])}"></div><div class="math-chip chip-one" aria-hidden="true">7 × 8</div><div class="math-chip chip-two" aria-hidden="true">✓</div></div></section></div>
+    return f'''<div class="hero-shell"><section class="hero"><div class="hero-copy"><p class="eyebrow">{esc(d["hero_kicker"])}</p><h1>{esc(d["hero_title"])}</h1><p class="lede">{esc(d["hero_text"])}</p><div class="actions"><a class="button button-primary" href="https://apps.apple.com/{LANGUAGES[locale]["store"]}/app/pitagorin/id{APP_ID}">{esc(d["download"])}</a><a class="button button-ghost" href="features.html">{esc(d["explore"])}</a></div><p class="hero-note">{esc(d["device"])}</p></div><div class="hero-visual" aria-label="Pitagorin"><div class="hero-orbit" aria-hidden="true"></div><div class="phone hero-phone-side"><img src="../{screenshot(locale, "01_carry")}" width="736" height="1600" alt="{esc(screenshot_copy(locale, "01_carry")[0])}"></div><div class="phone hero-phone-main"><img src="../{screenshot(locale, "06_home")}" width="736" height="1600" alt="{esc(screenshot_copy(locale, "06_home")[0])}"></div><div class="math-chip chip-one" aria-hidden="true">7 × 8</div><div class="math-chip chip-two" aria-hidden="true">✓</div></div></section></div>
 <section class="proof-bar"><div class="proof-bar-inner">{proof}</div></section>
 <section class="section"><div class="section-heading"><div><p class="eyebrow">{esc(d["why_kicker"])}</p><h2>{esc(d["why_title"])}</h2></div><p>{esc(d["why_text"])}</p></div><div class="grid">{benefits}</div></section>
 <section class="section tint"><div class="section-heading"><div><p class="eyebrow">{esc(d["screens_kicker"])}</p><h2>{esc(d["screens_title"])}</h2></div><p>{esc(d["screens_text"])}</p></div><div class="screen-story">{screens}</div><div class="actions"><a class="button button-dark" href="screenshots.html">{esc(d["view_screens"])}</a><a class="button button-secondary" href="features.html">{esc(d["compare"])}</a></div></section>
@@ -330,8 +331,8 @@ def render_features(locale: str, d: dict, c: dict) -> str:
     modes = "".join(f'<article class="card feature-card"><span class="tag">{esc(tag)}</span><h3>{esc(title)}</h3><p>{esc(text)}</p></article>' for tag, title, text in d["modes"])
     loop = "".join(f'<li>{esc(item)}</li>' for item in d["loop"])
     path = "".join(f'<div class="path-step"><strong>{esc(a)}</strong><span>{esc(b)}</span></div>' for a, b in d["path"])
-    pair = gallery_card(locale, "01_learning") + gallery_card(locale, "02_carry")
-    return f'''<div class="dark-hero"><section class="page-hero hero-inline-shot"><div><p class="eyebrow">{esc(d["hero_kicker"])}</p><h1>{esc(d["hero_title"])}</h1><p class="lede">{esc(d["hero_text"])}</p><div class="actions"><a class="button button-primary" href="#modes">{esc(d["compare"])}</a><a class="button button-ghost" href="screenshots.html">{esc(d["real"])}</a></div></div>{phone(locale, "05_speed", screenshot_copy(locale, "05_speed")[0])}</section></div>
+    pair = gallery_card(locale, "04_learning") + gallery_card(locale, "01_carry")
+    return f'''<div class="dark-hero"><section class="page-hero hero-inline-shot"><div><p class="eyebrow">{esc(d["hero_kicker"])}</p><h1>{esc(d["hero_title"])}</h1><p class="lede">{esc(d["hero_text"])}</p><div class="actions"><a class="button button-primary" href="#modes">{esc(d["compare"])}</a><a class="button button-ghost" href="screenshots.html">{esc(d["real"])}</a></div></div>{phone(locale, "07_speed", screenshot_copy(locale, "07_speed")[0])}</section></div>
 <section class="section" id="modes"><div class="section-heading"><div><p class="eyebrow">{esc(d["modes_kicker"])}</p><h2>{esc(d["modes_title"])}</h2></div><p>{esc(d["modes_text"])}</p></div><div class="feature-list">{modes}</div></section>
 <section class="section tint"><div class="split"><div><p class="eyebrow">{esc(d["loop_kicker"])}</p><h2>{esc(d["loop_title"])}</h2><p class="lede">{esc(d["loop_text"])}</p><ul class="checklist">{loop}</ul></div><div class="screen-story screen-pair">{pair}</div></div></section>
 <section class="section"><div class="section-heading"><div><p class="eyebrow">{esc(d["path_kicker"])}</p><h2>{esc(d["path_title"])}</h2></div><p>{esc(d["path_text"])}</p></div><div class="learning-path">{path}</div></section>
@@ -351,7 +352,7 @@ def render_parents(locale: str, d: dict, c: dict) -> str:
     cards = "".join(f'<article class="card"><div class="number-badge">0{i}</div><h3>{esc(a)}</h3><p>{esc(b)}</p></article>' for i, (a, b) in enumerate(d["expect"], 1))
     practice = "".join(f'<li>{esc(item)}</li>' for item in d["practice"])
     care = "".join(f'<div class="trust-item"><strong>{esc(a)}</strong><p>{esc(b)}</p></div>' for a, b in d["care"])
-    return f'''<div class="dark-hero"><section class="page-hero hero-inline-shot"><div><p class="eyebrow">{esc(d["hero_kicker"])}</p><h1>{esc(d["hero_title"])}</h1><p class="lede">{esc(d["hero_text"])}</p><div class="actions"><a class="button button-primary" href="https://apps.apple.com/{LANGUAGES[locale]["store"]}/app/pitagorin/id{APP_ID}">{esc(d["download"])}</a><a class="button button-ghost" href="#what-to-expect">{esc(d["expect_link"])}</a></div></div>{phone(locale, "01_learning", screenshot_copy(locale, "01_learning")[0])}</section></div>
+    return f'''<div class="dark-hero"><section class="page-hero hero-inline-shot"><div><p class="eyebrow">{esc(d["hero_kicker"])}</p><h1>{esc(d["hero_title"])}</h1><p class="lede">{esc(d["hero_text"])}</p><div class="actions"><a class="button button-primary" href="https://apps.apple.com/{LANGUAGES[locale]["store"]}/app/pitagorin/id{APP_ID}">{esc(d["download"])}</a><a class="button button-ghost" href="#what-to-expect">{esc(d["expect_link"])}</a></div></div>{phone(locale, "04_learning", screenshot_copy(locale, "04_learning")[0])}</section></div>
 <section class="section" id="what-to-expect"><div class="section-heading"><div><p class="eyebrow">{esc(d["expect_kicker"])}</p><h2>{esc(d["expect_title"])}</h2></div><p>{esc(d["expect_text"])}</p></div><div class="grid">{cards}</div></section>
 <section class="section tint"><div class="split"><div><p class="eyebrow">{esc(d["practice_kicker"])}</p><h2>{esc(d["practice_title"])}</h2><p class="lede">{esc(d["practice_text"])}</p></div><div class="card"><ul class="checklist">{practice}</ul></div></div></section>
 <section class="section"><div class="section-heading"><div><p class="eyebrow">{esc(d["care_kicker"])}</p><h2>{esc(d["care_title"])}</h2></div><p>{esc(d["care_text"])}</p></div><div class="trust-list">{care}</div></section>
@@ -385,7 +386,7 @@ def build_locale(locale: str) -> None:
     }
     for page in ("index", "features", "screenshots", "parents"):
         d = data[page]
-        output = document(locale, page, d["title"], d["description"], renderers[page](d), og_image={"screenshots": "02_carry", "features": "05_speed"}.get(page, "01_learning"))
+        output = document(locale, page, d["title"], d["description"], renderers[page](d), og_image={"screenshots": "01_carry", "features": "07_speed", "parents": "04_learning"}.get(page, "06_home"))
         (destination / f"{page}.html").write_text(output, encoding="utf-8")
     d = data["faq_page"]
     body, schema = render_faq(d, c)
