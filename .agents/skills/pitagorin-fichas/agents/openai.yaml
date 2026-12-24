@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fichas de Pitagorin"
+  short_description: "Crea y traduce fichas de Primaria con sus soluciones"
+  default_prompt: "Usa $pitagorin-fichas para preparar una ficha editable de Primaria con práctica guiada, reto y soluciones en un PDF aparte."
