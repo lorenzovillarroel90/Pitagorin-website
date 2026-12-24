@@ -21,6 +21,8 @@ const languageLabels = {
 const pathParts = window.location.pathname.split('/').filter(Boolean);
 const localeIndex = pathParts.findIndex((part) => ['es', 'de', 'fr', 'it'].includes(part));
 const currentLocale = document.documentElement.lang.split('-')[0] || 'en';
+const resourcePage = document.body.dataset.section === "recursos";
+if (resourcePage) languageLabels.es = "Inicio por idioma";
 const hasPageFile = pathParts.at(-1)?.endsWith('.html');
 const currentPage = hasPageFile ? pathParts.at(-1) : 'index.html';
 const baseParts = localeIndex >= 0
@@ -29,7 +31,7 @@ const baseParts = localeIndex >= 0
 const basePath = `/${baseParts.join('/')}${baseParts.length ? '/' : ''}`;
 
 const languageUrl = (locale) => {
-  const pagePath = currentPage === 'index.html' ? '' : currentPage;
+  const pagePath = resourcePage || currentPage === 'index.html' ? '' : currentPage;
   return locale === 'en'
     ? `${basePath}${pagePath}`
     : `${basePath}${locale}/${pagePath}`;
@@ -42,7 +44,7 @@ const languageLinks = (className) => Object.entries(languageNames).map(([locale,
   link.hreflang = locale;
   link.textContent = name;
   link.className = className;
-  if (locale === currentLocale) link.setAttribute('aria-current', 'true');
+  if (locale === currentLocale && !resourcePage) link.setAttribute('aria-current', 'true');
   link.addEventListener('click', () => {
     try {
       localStorage.setItem('pitagorin-language', locale);

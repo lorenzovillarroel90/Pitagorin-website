@@ -40,3 +40,9 @@ product guide; canonical HTML remains authoritative.
 
 See [`QA_PLAN.md`](QA_PLAN.md) for the desktop, mobile, accessibility,
 discoverability, and independent release checks.
+
+## Printable resources
+
+Open [Recursos](es/recursos/) to browse the Spanish materials. The other site languages link to this Spanish catalogue explicitly. The index and lesson pages are readable without JavaScript. The browser only filters locally. No registration, analytics or app installation is needed.
+
+Run `python3 tools/build_locales.py` from the repository root to regenerate localized pages, the resource HTML and the sitemap using the checked-in catalogue. To edit the original activities, build PDFs and previews or create the offline collection, see [the print generator guide](../tools/printables/README.md) in the repository. The Python authoring tools are outside the deployed site.

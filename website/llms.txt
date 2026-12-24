@@ -12,6 +12,10 @@ Localized websites:
 - French: https://lorenzovillarroel90.github.io/Pitagorin-website/fr/
 - Italian: https://lorenzovillarroel90.github.io/Pitagorin-website/it/
 
+## Printable learning materials
+
+[Free primary maths resources in Spanish](https://lorenzovillarroel90.github.io/Pitagorin-website/es/recursos/) include A4 worksheets, worked examples, separate answers and topic booklets. No account or app is needed.
+
 ## What Pitagorin teaches
 
 - Arithmetic: addition, subtraction, multiplication, division, fractions, decimals, percentages, powers, roots, and related operations.

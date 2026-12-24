@@ -1,0 +1,595 @@
+{
+  "locale": "es",
+  "topics": {
+    "numeracion": "Numeración",
+    "calculo": "Cálculo mental",
+    "sumas": "Sumas",
+    "restas": "Restas",
+    "multiplicacion": "Multiplicación",
+    "division": "División",
+    "problemas": "Problemas"
+  },
+  "levels": [
+    "Inicial",
+    "Intermedio",
+    "Avanzado"
+  ],
+  "items": [
+    {
+      "slug": "valor-posicional",
+      "title": "¿Cuánto vale cada cifra?",
+      "topic": "numeracion",
+      "goal": "Relaciona las cifras con placas, barras y unidades para descubrir qué vale un 4 según su posición.",
+      "tip": "Tapa las demás cifras. Pregunta si el 4 representa cuatro unidades o cuatro grupos de diez.",
+      "level": "Inicial",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Voy a construir el número 243 con bloques.",
+        "Miro los grupos de 100, de 10 y de 1. Una placa vale 100, una barra vale 10 y un cuadrado vale 1.",
+        "Me fijo en las barras. Hay cuatro barras. Cada una tiene diez unidades. 10 + 10 + 10 + 10 = 40.",
+        "Busco el 4 en el número 243. Está en el lugar de las decenas. Cada decena vale diez. En 243, el 4 vale 40."
+      ],
+      "files": {
+        "page": "valor-posicional.html",
+        "sheet": "valor-posicional.pdf",
+        "answers": "valor-posicional-soluciones.pdf",
+        "thumbnail": "valor-posicional.webp"
+      },
+      "keywords": "valor posicional unidades decenas centenas"
+    },
+    {
+      "slug": "descomponer-con-cero",
+      "title": "El lugar del cero",
+      "topic": "numeracion",
+      "goal": "Descompón números de tres cifras y descubre por qué el cero mantiene el lugar de las decenas.",
+      "tip": "Compara 306 con 36. Pide que explique cuántas decenas completas indica la cifra central de 306.",
+      "level": "Inicial",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Tengo 306 fichas. ¿Qué indica el cero?",
+        "Leo cada columna. El 3 ocupa las centenas y el 6 está en las unidades.",
+        "No hay decenas sueltas. El cero guarda su sitio entre el 3 y el 6. 300 + 0 + 6 = 306.",
+        "Escribo solo las partes que suman algo. Puedo quitar el cero de la suma, pero lo necesito en el número. 306 = 300 + 6."
+      ],
+      "files": {
+        "page": "descomponer-con-cero.html",
+        "sheet": "descomponer-con-cero.pdf",
+        "answers": "descomponer-con-cero-soluciones.pdf",
+        "thumbnail": "descomponer-con-cero.webp"
+      },
+      "keywords": "descomponer con cero descomposicion valor posicional"
+    },
+    {
+      "slug": "comparar-numeros",
+      "title": "¿Qué número es mayor?",
+      "topic": "numeracion",
+      "goal": "Compara dos cantidades por posición y detente en la primera cifra que cambia.",
+      "tip": "Si elige 428 porque acaba en 8, tapa las unidades y compara primero las decenas.",
+      "level": "Intermedio",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Quiero saber qué número es mayor, 428 o 451.",
+        "Empiezo por las centenas. Los dos números tienen cuatro centenas. Hay empate.",
+        "Comparo las decenas. El 2 representa veinte y el 5 representa cincuenta. 20 es menor que 50.",
+        "Elijo el que tiene más decenas. Las unidades ya no pueden cambiar el resultado. 451 es mayor que 428."
+      ],
+      "files": {
+        "page": "comparar-numeros.html",
+        "sheet": "comparar-numeros.pdf",
+        "answers": "comparar-numeros-soluciones.pdf",
+        "thumbnail": "comparar-numeros.webp"
+      },
+      "keywords": "comparar numeros"
+    },
+    {
+      "slug": "series-de-diez",
+      "title": "Saltos de diez en diez",
+      "topic": "numeracion",
+      "goal": "Continúa una serie al cruzar el cien y encuentra la cifra de las unidades que permanece igual.",
+      "tip": "Prueba a recorrer la recta hacia atrás. Cada salto de vuelta quita diez y conserva las unidades.",
+      "level": "Intermedio",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Salgo del 86 y doy tres saltos de diez.",
+        "Doy el primer salto. Añado una decena. Llego al 96.",
+        "Cruzo el cien. Nueve decenas y una más forman una centena. El 6 no cambia. 96 + 10 = 106.",
+        "Avanzo otra decena. Ahora tengo una centena, una decena y seis unidades. 106 + 10 = 116."
+      ],
+      "files": {
+        "page": "series-de-diez.html",
+        "sheet": "series-de-diez.pdf",
+        "answers": "series-de-diez-soluciones.pdf",
+        "thumbnail": "series-de-diez.webp"
+      },
+      "keywords": "series de diez"
+    },
+    {
+      "slug": "puente-al-diez",
+      "title": "Primero llego a diez",
+      "topic": "calculo",
+      "goal": "Divide un sumando en dos saltos para completar diez y añadir solo lo que falta.",
+      "tip": "Pregunta cuánto se ha usado del 7 para llegar a diez. Si vuelve a sumar 7, reconstruye los dos saltos.",
+      "level": "Inicial",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Para calcular 8 + 7, voy a partir el 7.",
+        "Busco cuánto le falta al 8 para llegar a 10. Del 8 al 10 hay dos pasos.",
+        "Separo esos 2 del 7. Uso dos unidades en el primer salto. Me quedan cinco. 7 = 2 + 5.",
+        "Añado las cinco que me quedan. Ya estoy en el 10. Ahora solo avanzo 5. 10 + 5 = 15."
+      ],
+      "files": {
+        "page": "puente-al-diez.html",
+        "sheet": "puente-al-diez.pdf",
+        "answers": "puente-al-diez-soluciones.pdf",
+        "thumbnail": "puente-al-diez.webp"
+      },
+      "keywords": "puente al diez"
+    },
+    {
+      "slug": "casi-dobles",
+      "title": "Un doble y una más",
+      "topic": "calculo",
+      "goal": "Empareja dos filas de estrellas para resolver sumas de números consecutivos con un doble conocido.",
+      "tip": "Tapa la estrella que sobra. Pide el doble antes de destaparla y preguntar qué cambia.",
+      "level": "Inicial",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "¿Cómo puedo sumar 7 + 8 sin contar de uno en uno?",
+        "Emparejo las dos filas. Cada estrella de arriba tiene pareja. Abajo sobra una.",
+        "Sumo los dos grupos iguales. Dos veces siete es el doble de siete. 7 + 7 = 14.",
+        "Añado la estrella que quedó sin pareja. El 8 es una unidad más que el 7. 14 + 1 = 15."
+      ],
+      "files": {
+        "page": "casi-dobles.html",
+        "sheet": "casi-dobles.pdf",
+        "answers": "casi-dobles-soluciones.pdf",
+        "thumbnail": "casi-dobles.webp"
+      },
+      "keywords": "casi dobles"
+    },
+    {
+      "slug": "compensar",
+      "title": "Sumar 9 de un salto",
+      "topic": "calculo",
+      "goal": "Suma diez y deshaz una unidad para calcular mentalmente sin perder de vista la cantidad inicial.",
+      "tip": "Pregunta si el primer salto se queda corto o se pasa. La respuesta determina en qué dirección corregir.",
+      "level": "Intermedio",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Quiero avanzar 9 desde el 46. Me resulta fácil sumar 10.",
+        "Comparo el 9 con el 10. El dibujo muestra que 10 incluye una unidad de más.",
+        "Avanzo una decena completa. La cifra de las unidades se queda igual. 46 + 10 = 56.",
+        "Retrocedo una unidad. Así corrijo el paso de más y avanzo justo 9. 56 − 1 = 55."
+      ],
+      "files": {
+        "page": "compensar.html",
+        "sheet": "compensar.pdf",
+        "answers": "compensar-soluciones.pdf",
+        "thumbnail": "compensar.webp"
+      },
+      "keywords": "compensar"
+    },
+    {
+      "slug": "sumar-sin-llevadas",
+      "title": "Sumas sin llevadas",
+      "topic": "sumas",
+      "goal": "Alinea unidades con unidades y decenas con decenas para sumar dos números en columnas.",
+      "tip": "Coloca una regla vertical entre las columnas. Si suma en diagonal, señala las dos cifras de la derecha.",
+      "level": "Inicial",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Voy a juntar 32 cromos y 25 cromos.",
+        "Coloco el 25 debajo del 32. El 5 va debajo del 2. El 2 de las decenas va debajo del 3.",
+        "Sumo la columna de la derecha. Dos unidades más cinco son siete. No llego a formar otra decena. 2 + 5 = 7 unidades.",
+        "Sumo las decenas. Tres decenas y dos decenas son cinco decenas. 32 + 25 = 57."
+      ],
+      "files": {
+        "page": "sumar-sin-llevadas.html",
+        "sheet": "sumar-sin-llevadas.pdf",
+        "answers": "sumar-sin-llevadas-soluciones.pdf",
+        "thumbnail": "sumar-sin-llevadas.webp"
+      },
+      "keywords": "sumar sin llevadas suma en columna"
+    },
+    {
+      "slug": "sumar-con-llevadas",
+      "title": "Sumas con llevadas",
+      "topic": "sumas",
+      "goal": "Rodea diez estrellas y reconoce esa decena nueva en la suma de las decenas.",
+      "tip": "Pide que señale el grupo de diez antes de escribir el 1. Tapa ese grupo para contar solo las unidades sueltas.",
+      "level": "Intermedio",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "¿Qué representa el 1 que llevamos al sumar 47 + 38?",
+        "Separa las decenas de las unidades. Primero junta 7 y 8 para obtener 15 unidades.",
+        "Rodea diez estrellas. Ese grupo se convierte en una decena y quedan cinco unidades sueltas.",
+        "Suma la decena nueva a las cuatro y las tres que ya tenías. Ocho decenas y cinco unidades forman el 85."
+      ],
+      "files": {
+        "page": "sumar-con-llevadas.html",
+        "sheet": "sumar-con-llevadas.pdf",
+        "answers": "sumar-con-llevadas-soluciones.pdf",
+        "thumbnail": "sumar-con-llevadas.webp"
+      },
+      "keywords": "sumar con llevadas"
+    },
+    {
+      "slug": "restar-sin-prestamo",
+      "title": "Restas sin préstamo",
+      "topic": "restas",
+      "goal": "Quita unidades y decenas por separado y recupera la cantidad de partida para comprobar la resta.",
+      "tip": "Si invierte el orden, pregunta cuántas pegatinas había al principio y cuáles se han regalado.",
+      "level": "Inicial",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "De 68 pegatinas regalo 24. ¿Cuántas me quedan?",
+        "Coloco el 24 debajo del 68. Alineo las unidades a la derecha y las decenas a la izquierda.",
+        "Quito cuatro unidades. Tengo ocho. Puedo quitar cuatro sin cambiar una decena. 8 − 4 = 4 unidades.",
+        "Quito dos de las seis decenas. Quedan cuatro decenas. También quedan cuatro unidades. 68 − 24 = 44."
+      ],
+      "files": {
+        "page": "restar-sin-prestamo.html",
+        "sheet": "restar-sin-prestamo.pdf",
+        "answers": "restar-sin-prestamo-soluciones.pdf",
+        "thumbnail": "restar-sin-prestamo.webp"
+      },
+      "keywords": "restar sin prestamo"
+    },
+    {
+      "slug": "restar-con-prestamo",
+      "title": "Restas con préstamo",
+      "topic": "restas",
+      "goal": "Convierte una decena en diez unidades para poder quitar más unidades de las que están sueltas.",
+      "tip": "Antes de restar, comprueba que las 3 decenas y las 12 unidades siguen valiendo 42.",
+      "level": "Intermedio",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "En 42 − 17 necesito quitar 7 unidades y solo veo 2.",
+        "Cambio una decena por diez unidades. Quedan 3 barras. Junto las 10 unidades nuevas con las 2 que tenía.",
+        "Ahora puedo quitar 7 unidades. Tenía 12 unidades sueltas después del cambio. 12 − 7 = 5 unidades.",
+        "Quito una de las tres decenas que quedan. 3 − 1 = 2 decenas. Con las cinco unidades forman el 25. 42 − 17 = 25."
+      ],
+      "files": {
+        "page": "restar-con-prestamo.html",
+        "sheet": "restar-con-prestamo.pdf",
+        "answers": "restar-con-prestamo-soluciones.pdf",
+        "thumbnail": "restar-con-prestamo.webp"
+      },
+      "keywords": "restar con prestamo restas con llevadas reagrupar"
+    },
+    {
+      "slug": "restar-con-ceros",
+      "title": "Restas con varios ceros",
+      "topic": "restas",
+      "goal": "Transforma una centena en diez decenas y una decena en diez unidades antes de restar paso a paso.",
+      "tip": "En la práctica de 600 − 248, tapa la placa cambiada y luego una barra. Comprueba que 500 + 90 + 10 = 600.",
+      "level": "Avanzado",
+      "locale": "es",
+      "sheets": 5,
+      "keys": 3,
+      "explanation": [
+        "¿Cómo se resta 237 de 500 si no hay unidades sueltas?",
+        "Cambia una de las cinco centenas por diez decenas. Aún tienes cuatro centenas enteras.",
+        "Cambia una de las diez decenas por diez unidades. Quedan nueve decenas y el total sigue siendo 400 + 90 + 10 = 500.",
+        "Quita dos centenas, tres decenas y siete unidades. Quedan 263. Comprueba que 263 + 237 = 500."
+      ],
+      "files": {
+        "page": "restar-con-ceros.html",
+        "sheet": "restar-con-ceros.pdf",
+        "answers": "restar-con-ceros-soluciones.pdf",
+        "thumbnail": "restar-con-ceros.webp"
+      },
+      "keywords": "restar con ceros restas con llevadas prestamos reagrupar"
+    },
+    {
+      "slug": "filas-iguales",
+      "title": "Multiplicar por filas",
+      "topic": "multiplicacion",
+      "goal": "Conecta cada fila de estrellas con un sumando y escribe la suma repetida como una multiplicación.",
+      "tip": "Recorre cada fila con un dedo al decir «cinco». Gira la hoja un cuarto de vuelta y cuenta de nuevo.",
+      "level": "Inicial",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "¿Por qué tres filas de cinco estrellas se escriben como 3 × 5?",
+        "Cuenta las estrellas de una fila. Comprueba que las otras dos tienen la misma cantidad.",
+        "Di cinco al recorrer cada fila. Escribe 5 + 5 + 5 = 15.",
+        "El primer factor cuenta las filas y el segundo, las estrellas que tiene cada una. Por eso 3 × 5 = 15."
+      ],
+      "files": {
+        "page": "filas-iguales.html",
+        "sheet": "filas-iguales.pdf",
+        "answers": "filas-iguales-soluciones.pdf",
+        "thumbnail": "filas-iguales.webp"
+      },
+      "keywords": "filas iguales tablas factores suma repetida"
+    },
+    {
+      "slug": "tabla-del-diez",
+      "title": "La tabla del 10",
+      "topic": "multiplicacion",
+      "goal": "Cuenta paquetes completos de diez y convierte el número de paquetes en decenas.",
+      "tip": "Pregunta qué significa el cero de 30. Señala que no ha quedado ninguna estrella fuera de los grupos de diez.",
+      "level": "Inicial",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Hay 3 filas de 10 estrellas. ¿Cuántas son?",
+        "Miro una fila completa. Diez estrellas forman una decena. Cada fila tiene una decena.",
+        "Cuento de diez en diez. Una fila vale diez, dos valen veinte y tres valen treinta. 10 + 10 + 10 = 30.",
+        "Escribo tres grupos de diez. Son 3 decenas y ninguna unidad suelta. 3 × 10 = 30."
+      ],
+      "files": {
+        "page": "tabla-del-diez.html",
+        "sheet": "tabla-del-diez.pdf",
+        "answers": "tabla-del-diez-soluciones.pdf",
+        "thumbnail": "tabla-del-diez.webp"
+      },
+      "keywords": "tabla del diez tablas decenas"
+    },
+    {
+      "slug": "tabla-del-seis",
+      "title": "Construye la tabla del 6",
+      "topic": "multiplicacion",
+      "goal": "Usa cinco filas conocidas y una fila extra para obtener productos nuevos sin empezar a contar otra vez.",
+      "tip": "Tapa la fila inferior. Pide el total de las cinco primeras y pregunta cuántas estrellas añade la última.",
+      "level": "Intermedio",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Sé cuánto son 5 × 6. ¿Cómo averiguo 6 × 6?",
+        "Separo las cinco primeras filas. Hay seis estrellas en cada fila. Cinco filas suman treinta.",
+        "Miro la fila que queda debajo de la línea. Añado seis estrellas a las treinta que ya tenía. 30 + 6 = 36.",
+        "Cuento las seis filas juntas. Con una fila más he pasado de 5 × 6 a 6 × 6. 6 × 6 = 36."
+      ],
+      "files": {
+        "page": "tabla-del-seis.html",
+        "sheet": "tabla-del-seis.pdf",
+        "answers": "tabla-del-seis-soluciones.pdf",
+        "thumbnail": "tabla-del-seis.webp"
+      },
+      "keywords": "tabla del seis tablas patrones"
+    },
+    {
+      "slug": "multiplicar-en-columna",
+      "title": "Multiplicar en columna",
+      "topic": "multiplicacion",
+      "goal": "Multiplica por una cifra manteniendo el valor de las unidades y de las decenas en la cuenta escrita.",
+      "tip": "Señala el 2 de 23 antes de multiplicar. Vale dos decenas. Su producto por tres es sesenta.",
+      "level": "Intermedio",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Hay 3 cajas con 23 piezas cada una.",
+        "Escribo el 3 bajo las unidades del 23. Voy a multiplicar las unidades y luego las decenas.",
+        "Multiplico las tres unidades por tres. Escribo el 9 debajo de las unidades. 3 × 3 = 9 unidades.",
+        "Multiplico las dos decenas por tres. Obtengo 6 decenas. Escribo el 6 a la izquierda del 9. 23 × 3 = 69."
+      ],
+      "files": {
+        "page": "multiplicar-en-columna.html",
+        "sheet": "multiplicar-en-columna.pdf",
+        "answers": "multiplicar-en-columna-soluciones.pdf",
+        "thumbnail": "multiplicar-en-columna.webp"
+      },
+      "keywords": "multiplicar en columna multiplicaciones por escrito"
+    },
+    {
+      "slug": "multiplicar-con-llevadas",
+      "title": "Multiplicar con llevadas",
+      "topic": "multiplicacion",
+      "goal": "Reagrupa el producto de las unidades y añade la decena nueva después de multiplicar las decenas.",
+      "tip": "Pregunta si el 1 de arriba se multiplica de nuevo. Ya forma parte del producto de las unidades.",
+      "level": "Avanzado",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "¿Qué hago si al multiplicar las unidades obtengo 10 o más?",
+        "Multiplico las unidades. 6 × 3 = 18. Escribo 8 y guardo la decena nueva sobre el 2.",
+        "Multiplico las decenas del 26. El 2 representa dos decenas. Tres veces dos decenas son seis. 2 × 3 = 6 decenas.",
+        "Sumo la decena que guardé. 6 + 1 = 7 decenas. A su derecha ya tengo el 8. 26 × 3 = 78."
+      ],
+      "files": {
+        "page": "multiplicar-con-llevadas.html",
+        "sheet": "multiplicar-con-llevadas.pdf",
+        "answers": "multiplicar-con-llevadas-soluciones.pdf",
+        "thumbnail": "multiplicar-con-llevadas.webp"
+      },
+      "keywords": "multiplicar con llevadas multiplicaciones por escrito"
+    },
+    {
+      "slug": "reparto-igual",
+      "title": "Reparto en partes iguales",
+      "topic": "division",
+      "goal": "Reparte una colección entre varias personas y comprueba que todas reciben la misma cantidad.",
+      "tip": "Entrega una ficha a cada persona por turno. Si dos grupos tienen tamaños distintos, repite la última vuelta.",
+      "level": "Inicial",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Tengo 12 estrellas para 3 amigos. ¿Cuántas recibe cada uno?",
+        "Preparo un espacio para cada amigo. Reparto una estrella a cada uno en cada vuelta.",
+        "Cuento las estrellas de cada grupo. Tras cuatro vueltas se han repartido todas. Cada amigo tiene cuatro. 4 + 4 + 4 = 12.",
+        "Escribo el reparto como una división. El signo ÷ indica que reparto el total en partes iguales. 12 ÷ 3 = 4."
+      ],
+      "files": {
+        "page": "reparto-igual.html",
+        "sheet": "reparto-igual.pdf",
+        "answers": "reparto-igual-soluciones.pdf",
+        "thumbnail": "reparto-igual.webp"
+      },
+      "keywords": "reparto igual division exacta dividir reparto"
+    },
+    {
+      "slug": "cuantos-grupos",
+      "title": "¿Cuántos grupos caben?",
+      "topic": "division",
+      "goal": "Descubre el número de paquetes cuando se conoce el total y cuántos objetos caben en cada uno.",
+      "tip": "Señala un paquete y pregunta qué se conoce de él. Esta vez la respuesta es un número de paquetes.",
+      "level": "Intermedio",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Tengo 12 estrellas. En cada sobre caben 3.",
+        "Lleno un sobre cada vez. Cada grupo de tres estrellas llena un sobre.",
+        "Cuento cuántos grupos he formado. Puedo sacar tres estrellas cuatro veces hasta llegar a cero. 12 − 3 − 3 − 3 − 3 = 0.",
+        "Escribo cuántos sobres he llenado. El 3 dice cuántas caben en un sobre. El 4 cuenta los sobres. 12 ÷ 3 = 4 sobres."
+      ],
+      "files": {
+        "page": "cuantos-grupos.html",
+        "sheet": "cuantos-grupos.pdf",
+        "answers": "cuantos-grupos-soluciones.pdf",
+        "thumbnail": "cuantos-grupos.webp"
+      },
+      "keywords": "cuantos grupos dividir agrupaciones"
+    },
+    {
+      "slug": "division-con-resto",
+      "title": "Cuando sobra algo",
+      "topic": "division",
+      "goal": "Forma grupos completos, identifica el resto y comprueba que no alcanza para llenar otro grupo.",
+      "tip": "Si deja cuatro o más objetos sueltos en el ejemplo, prueba a llenar otro grupo de cuatro.",
+      "level": "Avanzado",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Guardo 14 estrellas en bolsas de 4. ¿Cuántas sobran?",
+        "Formo grupos completos de cuatro. Consigo tres bolsas llenas. Hay estrellas fuera de las bolsas.",
+        "Cuento las que he guardado. Multiplico el número de bolsas por las estrellas de cada una. 3 × 4 = 12.",
+        "Resto las que guardé del total. 14 − 12 = 2. Las dos que sobran son el resto. 3 bolsas y 2 estrellas sueltas."
+      ],
+      "files": {
+        "page": "division-con-resto.html",
+        "sheet": "division-con-resto.pdf",
+        "answers": "division-con-resto-soluciones.pdf",
+        "thumbnail": "division-con-resto.webp"
+      },
+      "keywords": "division con resto dividir sobrantes"
+    },
+    {
+      "slug": "biblioteca",
+      "title": "Libros para la biblioteca",
+      "topic": "problemas",
+      "goal": "Lee una historia de dos colecciones y distingue las partes del total que pide la pregunta.",
+      "tip": "Pregunta si el total debe ser mayor o menor que cada colección. Después deja que elija la operación.",
+      "level": "Inicial",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Hay 14 cuentos y 8 cómics en una balda. ¿Cuántos libros hay?",
+        "Localizo las dos partes. Una parte representa los cuentos. La otra representa los cómics.",
+        "Para hallar el total, junto las partes. Del 8 tomo 6 para completar 20. Quedan 2 por sumar. 14 + 6 = 20.",
+        "Añado los dos cómics que faltaban. El resultado incluye todos los libros de la balda. 14 + 8 = 22 libros."
+      ],
+      "files": {
+        "page": "biblioteca.html",
+        "sheet": "biblioteca.pdf",
+        "answers": "biblioteca-soluciones.pdf",
+        "thumbnail": "biblioteca.webp"
+      },
+      "keywords": "biblioteca"
+    },
+    {
+      "slug": "comparar-colecciones",
+      "title": "La diferencia de cromos",
+      "topic": "problemas",
+      "goal": "Compara dos colecciones mediante barras y encuentra cuántos cromos necesita una para igualar a la otra.",
+      "tip": "Alinea los extremos izquierdos. Pregunta qué parte de la barra grande queda sin pareja.",
+      "level": "Intermedio",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Luz tiene 28 cromos y Álex tiene 19. ¿Cuántos más tiene Luz?",
+        "Coloco las dos colecciones una bajo otra. La parte con la interrogación es lo que le falta a Álex.",
+        "Avanzo desde 19 hasta 28. De 19 a 20 falta uno. Desde 20 hasta 28 faltan ocho más. 1 + 8 = 9.",
+        "Compruebo la diferencia. Si Álex consigue nueve cromos, tendrá tantos como Luz. 19 + 9 = 28."
+      ],
+      "files": {
+        "page": "comparar-colecciones.html",
+        "sheet": "comparar-colecciones.pdf",
+        "answers": "comparar-colecciones-soluciones.pdf",
+        "thumbnail": "comparar-colecciones.webp"
+      },
+      "keywords": "comparar colecciones"
+    },
+    {
+      "slug": "precio-de-entradas",
+      "title": "Entradas para el teatro",
+      "topic": "problemas",
+      "goal": "Distingue el precio de una entrada del importe total y multiplica por el número de asistentes.",
+      "tip": "Si suma el precio y el número de personas, dibuja una entrada con su precio para cada persona.",
+      "level": "Intermedio",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Tres personas pagan 12 euros cada una. ¿Cuánto pagan juntas?",
+        "Represento cada euro con una estrella. Cada fila es una entrada. Separo sus 12 euros en 10 y 2.",
+        "Calculo las dos partes del precio. Hay tres grupos de diez y tres grupos de dos. 3 × 10 = 30      y      3 × 2 = 6.",
+        "Junto las dos cantidades de dinero. Los treinta euros y los seis euros pagan las tres entradas. 30 + 6 = 36 euros."
+      ],
+      "files": {
+        "page": "precio-de-entradas.html",
+        "sheet": "precio-de-entradas.pdf",
+        "answers": "precio-de-entradas-soluciones.pdf",
+        "thumbnail": "precio-de-entradas.webp"
+      },
+      "keywords": "precio de entradas"
+    },
+    {
+      "slug": "dos-operaciones",
+      "title": "La merienda de la clase",
+      "topic": "problemas",
+      "goal": "Resuelve un problema de dos operaciones. Primero averigua el total y luego descuenta lo que se reparte.",
+      "tip": "Pregunta qué significa el primer resultado y por qué todavía no responde a la pregunta final.",
+      "level": "Avanzado",
+      "locale": "es",
+      "sheets": 2,
+      "keys": 1,
+      "explanation": [
+        "Hay 4 platos de 6 galletas. Se comen 9. ¿Cuántas quedan?",
+        "Busco cuántas galletas había al principio. Cada grupo de estrellas representa un plato con seis galletas.",
+        "Multiplico antes de quitar ninguna. Los cuatro platos tienen la misma cantidad. 4 × 6 = 24 galletas.",
+        "Quito las nueve que se han comido. Ahora sí puedo restar las nueve del total. 24 − 9 = 15 galletas."
+      ],
+      "files": {
+        "page": "dos-operaciones.html",
+        "sheet": "dos-operaciones.pdf",
+        "answers": "dos-operaciones-soluciones.pdf",
+        "thumbnail": "dos-operaciones.webp"
+      },
+      "keywords": "dos operaciones"
+    }
+  ]
+}
